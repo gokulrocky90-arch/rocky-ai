@@ -1,0 +1,17 @@
+{
+  "name": "ROCKY AI",
+  "short_name": "ROCKY AI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030912",
+  "theme_color": "#030912",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
