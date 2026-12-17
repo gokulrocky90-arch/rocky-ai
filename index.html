@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#030912">
+<title>ROCKY AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: radial-gradient(
+    ellipse at center, #09253b, #030912 70%
+  );
+  color: #00d9ff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.container {
+  width: 100%;
+  padding: 25px;
+}
+
+h1 {
+  font-size: 34px;
+  letter-spacing: 8px;
+  text-shadow: 0 0 20px #00d9ff;
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #91b7cc;
+}
+
+.orb {
+  width: 190px;
+  height: 190px;
+  margin: 65px auto;
+  border-radius: 50%;
+  position: relative;
+  background: radial-gradient(
+    circle, #e0ffff, #00d9ff 20%,
+    #0066aa 45%, #03101e 75%
+  );
+  border: 2px solid #00d9ff;
+  box-shadow:
+    0 0 30px #00d9ff,
+    0 0 70px #0077ff,
+    inset 0 0 30px #00d9ff;
+  animation: pulse 3s infinite ease-in-out;
+}
+
+.orb::before {
+  content: "";
+  position: absolute;
+  inset: -18px;
+  border: 2px dashed #00d9ff;
+  border-radius: 50%;
+  animation: rotate 12s infinite linear;
+}
+
+.orb::after {
+  content: "";
+  position: absolute;
+  inset: -32px;
+  border: 1px solid #155a78;
+  border-radius: 50%;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(0.96); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+.status {
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.greeting {
+  color: #e0faff;
+  font-size: 19px;
+  line-height: 1.6;
+  margin-top: 25px;
+}
+
+.footer {
+  margin-top: 45px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #54788f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orb, .orb::before {
+    animation: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ROCKY AI</h1>
+
+<div class="subtitle">
+PERSONAL INTELLIGENT ASSISTANT
+</div>
+
+<div class="orb"></div>
+
+<div class="status">
+ROCKY INTERFACE
+</div>
+
+<div class="greeting">
+Hi Thala!<br>
+Rocky ready. Sollunga!
+</div>
+
+<div class="footer">
+DESIGNED FOR GOKUL<br><br>
+ROCKY AI • VERSION 1.0
+</div>
+
+</div>
+
+<!-- LIVEKIT WIDGET CODE GOES HERE -->
+
+</body>
+</html>
